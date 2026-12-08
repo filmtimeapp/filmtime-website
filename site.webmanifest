@@ -1,0 +1,23 @@
+{
+  "name": "فیلم تایم — اپلیکیشن تماشا و دانلود فیلم و سریال",
+  "short_name": "فیلم تایم",
+  "description": "اپلیکیشن رایگان اندروید برای تماشای آنلاین و دانلود فیلم و سریال",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171D21",
+  "theme_color": "#171D21",
+  "icons": [
+    {
+      "src": "assets/img/icons/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

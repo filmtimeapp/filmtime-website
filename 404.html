@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صفحه پیدا نشد | فیلم تایم</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/icons/favicon-48.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261204">
+  <!-- روی GitHub Pages فایل _redirects کار نمی‌کند؛ این اسکریپت مسیرهای کوتاه
+       (download / github) را از طریق صفحه 404 هدایت می‌کند. روی Cloudflare هم بی‌ضرر است
+       چون آنجا _redirects زودتر از 404 پاسخ می‌دهد -->
+  <script>
+  (function () {
+    var parts = location.pathname.split("/").filter(Boolean);
+    var last = parts.length ? parts[parts.length - 1] : "";
+    var map = {
+      "download": "https://github.com/BuiltByAmirali/FilmTime/releases/latest",
+      "github": "https://github.com/BuiltByAmirali/FilmTime"
+    };
+    if (map[last]) {
+      history.replaceState(null, "", location.pathname.slice(0, location.pathname.length - last.length));
+      location.replace(map[last]);
+    }
+  })();
+  </script>
+</head>
+<body>
+  <main class="container" style="min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:18px;padding-block:60px">
+    <img src="assets/img/icons/app-icon.png" alt="لوگوی فیلم تایم" width="84" height="84" style="border-radius:20px">
+    <h1 style="font-size:2rem;margin:0">۴۰۴ — این صفحه وجود ندارد</h1>
+    <p style="color:#BDBDBD;max-width:420px;margin:0">صفحه‌ای که دنبالش بودی پیدا نشد. می‌توانی از صفحهٔ اصلی ادامه بدهی یا مستقیم اپلیکیشن را دانلود کنی.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+      <a class="btn btn-gold" href="/">بازگشت به صفحهٔ اصلی</a>
+      <a class="btn btn-ghost" href="https://github.com/BuiltByAmirali/FilmTime/releases/latest" rel="noopener noreferrer">دانلود اپلیکیشن</a>
+    </div>
+  </main>
+</body>
+</html>
